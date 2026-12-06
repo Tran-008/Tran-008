@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Tran-008 GitHub Profile Hero">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04070d"/>
+      <stop offset="50%" stop-color="#0a1020"/>
+      <stop offset="100%" stop-color="#081b1e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#38bdf8" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-weight: 800; letter-spacing: -1.2px; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes beam { 0% { transform: translateX(-360px); } 100% { transform: translateX(1200px); } }
+      @keyframes synapse { to { stroke-dashoffset: -44; } }
+      @keyframes pulseNode { 0%, 100% { r: 5; opacity: 0.95; } 50% { r: 8; opacity: 0.45; } }
+      @keyframes orbit { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+      .scan { animation: beam 5s linear infinite; }
+      .edge { stroke-dasharray: 6 6; animation: synapse 2.1s linear infinite; }
+      .node { animation: pulseNode 2.4s ease-in-out infinite; }
+      .ringOrbit { transform-origin: 970px 170px; animation: orbit 24s linear infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#grid)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="180" cy="80" r="180" fill="#38bdf8" opacity="0.07"/>
+  <circle cx="970" cy="170" r="185" fill="#2dd4bf" opacity="0.08"/>
+  <circle cx="1060" cy="70" r="130" fill="#a78bfa" opacity="0.08"/>
+
+  <!-- Top & bottom animated beams -->
+  <rect class="scan" x="0" y="0" width="360" height="2.5" fill="url(#beamGrad)"/>
+
+  <!-- Left Identity Block -->
+  <g transform="translate(64, 64)">
+    <rect x="0" y="0" width="292" height="30" rx="15" fill="#0d1b2e" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <circle cx="17" cy="15" r="4.5" fill="#2dd4bf">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="31" y="19.5" class="mono" font-size="11.5" fill="#7dd3fc" letter-spacing="1.3">AI &amp; ML ENGINEER // FULL-STACK</text>
+
+    <text x="0" y="86" class="name" font-size="52" fill="#f8fafc">Tranpreet <tspan fill="url(#accent)">Singh</tspan></text>
+    <text x="2" y="120" class="mono" font-size="16" fill="#5eead4" letter-spacing="1">@Tran-008 · 1st Year B.Sc. AI &amp; ML</text>
+
+    <text x="2" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" fill="#94a3b8">
+      Shipping real-time AI fact-checkers, zero-drift FinTech ledgers &amp; production SaaS.
+    </text>
+
+    <!-- Highlight Pills -->
+    <g transform="translate(0, 184)">
+      <rect x="0" y="0" width="132" height="30" rx="8" fill="#0e1726" stroke="#1e293b"/>
+      <text x="14" y="19.5" class="mono" font-size="12" fill="#38bdf8">🛡️ Multi-LLM</text>
+
+      <rect x="142" y="0" width="134" height="30" rx="8" fill="#0e1726" stroke="#1e293b"/>
+      <text x="156" y="19.5" class="mono" font-size="12" fill="#2dd4bf">💸 FinTech UPI</text>
+
+      <rect x="286" y="0" width="136" height="30" rx="8" fill="#0e1726" stroke="#1e293b"/>
+      <text x="300" y="19.5" class="mono" font-size="12" fill="#a78bfa">⚡ React / Flask</text>
+
+      <rect x="432" y="0" width="142" height="30" rx="8" fill="#0e1726" stroke="#1e293b"/>
+      <text x="446" y="19.5" class="mono" font-size="12" fill="#fbbf24">🇮🇳 Built in India</text>
+    </g>
+  </g>
+
+  <!-- Right Neural Constellation Visual -->
+  <g>
+    <circle cx="970" cy="170" r="106" fill="none" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="4 6" class="ringOrbit"/>
+    <circle cx="970" cy="170" r="74" fill="none" stroke="#134e4a" stroke-width="1"/>
+
+    <!-- Neural edges -->
+    <line class="edge" x1="870" y1="100" x2="970" y2="170" stroke="#38bdf8" stroke-width="1.8" opacity="0.75"/>
+    <line class="edge" x1="860" y1="220" x2="970" y2="170" stroke="#2dd4bf" stroke-width="1.8" opacity="0.75"/>
+    <line class="edge" x1="1075" y1="95" x2="970" y2="170" stroke="#a78bfa" stroke-width="1.8" opacity="0.75"/>
+    <line class="edge" x1="1085" y1="230" x2="970" y2="170" stroke="#38bdf8" stroke-width="1.8" opacity="0.75"/>
+    <line class="edge" x1="970" y1="62" x2="970" y2="170" stroke="#2dd4bf" stroke-width="1.8" opacity="0.75"/>
+    <line class="edge" x1="970" y1="278" x2="970" y2="170" stroke="#a78bfa" stroke-width="1.8" opacity="0.75"/>
+
+    <!-- Outer nodes -->
+    <circle cx="870" cy="100" r="5" fill="#38bdf8" class="node"/>
+    <circle cx="860" cy="220" r="5" fill="#2dd4bf" class="node"/>
+    <circle cx="1075" cy="95" r="5" fill="#a78bfa" class="node"/>
+    <circle cx="1085" cy="230" r="5" fill="#38bdf8" class="node"/>
+    <circle cx="970" cy="62" r="5" fill="#fbbf24" class="node"/>
+    <circle cx="970" cy="278" r="5" fill="#34d399" class="node"/>
+
+    <!-- Center core badge -->
+    <circle cx="970" cy="170" r="36" fill="#091322" stroke="url(#accent)" stroke-width="2.5" filter="url(#glow)"/>
+    <text x="970" y="167" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#f8fafc">TRAN</text>
+    <text x="970" y="184" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#2dd4bf">-008</text>
+  </g>
+</svg>

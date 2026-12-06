@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" width="1100" height="220" role="img" aria-label="Tran-008 Terminal Profile">
+  <defs>
+    <style>
+      .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .cursor { animation: blink 1s step-end infinite; }
+    </style>
+  </defs>
+  <rect width="1100" height="220" rx="14" fill="#080c14" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Window Bar -->
+  <rect width="1100" height="34" rx="14" fill="#0f172a"/>
+  <rect y="20" width="1100" height="14" fill="#0f172a"/>
+  <circle cx="22" cy="17" r="5.5" fill="#ef4444"/>
+  <circle cx="42" cy="17" r="5.5" fill="#f59e0b"/>
+  <circle cx="62" cy="17" r="5.5" fill="#10b981"/>
+  <text x="550" y="21" text-anchor="middle" class="m" font-size="11.5" fill="#64748b">tran-008@github: ~/workspace</text>
+
+  <g transform="translate(28, 62)" class="m" font-size="13.5">
+    <text x="0" y="0" fill="#2dd4bf">$ <tspan fill="#e2e8f0">whoami --verbose</tspan></text>
+    <text x="0" y="26" fill="#94a3b8">name: <tspan fill="#f8fafc">Tranpreet Singh</tspan>  |  degree: <tspan fill="#38bdf8">B.Sc. AI &amp; ML (1st Year)</tspan>  |  handle: <tspan fill="#a78bfa">@Tran-008</tspan></text>
+
+    <text x="0" y="60" fill="#2dd4bf">$ <tspan fill="#e2e8f0">ls -la ./focus-areas</tspan></text>
+    <text x="0" y="86" fill="#34d399">drwxr-xr-x  <tspan fill="#f8fafc">ai-verification/</tspan>    <tspan fill="#64748b"># Multi-LLM pipelines (Groq, DeepSeek, Gemini) + Exa grounding</tspan></text>
+    <text x="0" y="108" fill="#38bdf8">drwxr-xr-x  <tspan fill="#f8fafc">fintech-ledgers/</tspan>    <tspan fill="#64748b"># Integer-paise math, NPCI UPI QR, Zero-JS Flask budgets</tspan></text>
+    <text x="0" y="130" fill="#fbbf24">drwxr-xr-x  <tspan fill="#f8fafc">retail-saas/</tspan>        <tspan fill="#64748b"># Multi-tenant GST POS, Neon Postgres, Vercel serverless</tspan></text>
+    <rect x="0" y="142" width="9" height="15" fill="#2dd4bf" class="cursor"/>
+  </g>
+</svg>
