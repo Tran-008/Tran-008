@@ -125,7 +125,7 @@
 
 <div align="center">
 
-<img src="./assets/analytics.svg" alt="Tran-008 Portfolio Telemetry & Core Stack" width="100%" />
+<img src="./assets/telemetry.svg" alt="Tran-008 Portfolio Telemetry and Core Stack" width="100%" />
 
 <br/><br/>
 
