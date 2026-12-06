@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" width="1100" height="220" role="img" aria-label="Tran-008 Engineering & Stack Telemetry">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c14"/>
+      <stop offset="100%" stop-color="#0a1520"/>
+    </linearGradient>
+    <linearGradient id="py" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="ts" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf"/><stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="js" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="web" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <style>
+      .h { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 700; }
+      .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .bar { transform-origin: left center; animation: grow 1.2s ease-out forwards; }
+      .dot { animation: pulse 1.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="1100" height="220" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.4"/>
+
+  <!-- Left Panel: Repo Telemetry -->
+  <g transform="translate(28, 26)">
+    <text x="0" y="14" class="m" font-size="11.5" fill="#2dd4bf" letter-spacing="1.4">TRAN-008 // PORTFOLIO TELEMETRY</text>
+    <line x1="0" y1="26" x2="480" y2="26" stroke="#1e293b"/>
+
+    <!-- 4 Metric Tiles -->
+    <g transform="translate(0, 42)">
+      <rect width="110" height="68" rx="10" fill="#0d1522" stroke="#1e293b"/>
+      <text x="14" y="24" class="m" font-size="10.5" fill="#94a3b8">REPOSITORIES</text>
+      <text x="14" y="52" class="h" font-size="26" fill="#38bdf8">8</text>
+
+      <rect x="122" width="110" height="68" rx="10" fill="#0d1522" stroke="#1e293b"/>
+      <text x="136" y="24" class="m" font-size="10.5" fill="#94a3b8">AI / FINTECH</text>
+      <text x="136" y="52" class="h" font-size="26" fill="#2dd4bf">3</text>
+
+      <rect x="244" width="110" height="68" rx="10" fill="#0d1522" stroke="#1e293b"/>
+      <text x="258" y="24" class="m" font-size="10.5" fill="#94a3b8">SAAS / WEB</text>
+      <text x="258" y="52" class="h" font-size="26" fill="#a78bfa">3</text>
+
+      <rect x="366" width="114" height="68" rx="10" fill="#0d1522" stroke="#1e293b"/>
+      <text x="380" y="24" class="m" font-size="10.5" fill="#94a3b8">TARGETS</text>
+      <text x="380" y="52" class="h" font-size="22" fill="#fbbf24">Web+APK</text>
+    </g>
+
+    <g transform="translate(0, 130)">
+      <circle cx="7" cy="12" r="4" fill="#34d399" class="dot"/>
+      <text x="20" y="16" class="m" font-size="11.5" fill="#cbd5e1">Active focus: <tspan fill="#5eead4">Multi-LLM AI Verification · Integer-Paise FinTech · MSME SaaS</tspan></text>
+      <text x="0" y="38" class="m" font-size="11" fill="#64748b">B.Sc. AI &amp; ML (1st Year) · Shipping production web, mobile &amp; browser systems</text>
+    </g>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="540" y1="24" x2="540" y2="196" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Right Panel: Core Stack Distribution Across Projects -->
+  <g transform="translate(572, 26)">
+    <text x="0" y="14" class="m" font-size="11.5" fill="#38bdf8" letter-spacing="1.4">CORE STACK ACROSS PROJECTS</text>
+    <line x1="0" y1="26" x2="500" y2="26" stroke="#1e293b"/>
+
+    <!-- Bar 1: Python & AI -->
+    <g transform="translate(0, 44)">
+      <text x="0" y="12" class="m" font-size="11.5" fill="#e2e8f0">Python (FastAPI · Flask · AI Pipelines)</text>
+      <text x="498" y="12" text-anchor="end" class="m" font-size="11.5" fill="#38bdf8">2 flagship repos</text>
+      <rect x="0" y="20" width="500" height="8" rx="4" fill="#131e2e"/>
+      <rect class="bar" x="0" y="20" width="380" height="8" rx="4" fill="url(#py)"/>
+    </g>
+
+    <!-- Bar 2: TypeScript & React -->
+    <g transform="translate(0, 82)">
+      <text x="0" y="12" class="m" font-size="11.5" fill="#e2e8f0">TypeScript / React 19 / Capacitor 7</text>
+      <text x="498" y="12" text-anchor="end" class="m" font-size="11.5" fill="#2dd4bf">2 flagship repos</text>
+      <rect x="0" y="20" width="500" height="8" rx="4" fill="#131e2e"/>
+      <rect class="bar" x="0" y="20" width="340" height="8" rx="4" fill="url(#ts)"/>
+    </g>
+
+    <!-- Bar 3: JavaScript & Serverless -->
+    <g transform="translate(0, 120)">
+      <text x="0" y="12" class="m" font-size="11.5" fill="#e2e8f0">JavaScript / HTML5 / Vercel Serverless</text>
+      <text x="498" y="12" text-anchor="end" class="m" font-size="11.5" fill="#fbbf24">3 web &amp; extension repos</text>
+      <rect x="0" y="20" width="500" height="8" rx="4" fill="#131e2e"/>
+      <rect class="bar" x="0" y="20" width="410" height="8" rx="4" fill="url(#js)"/>
+    </g>
+
+    <!-- Bar 4: Postgres & Redis -->
+    <g transform="translate(0, 158)">
+      <text x="0" y="12" class="m" font-size="11.5" fill="#e2e8f0">Supabase RLS · Neon Postgres · Upstash Redis</text>
+      <text x="498" y="12" text-anchor="end" class="m" font-size="11.5" fill="#c084fc">5 cloud-backed repos</text>
+      <rect x="0" y="20" width="500" height="8" rx="4" fill="#131e2e"/>
+      <rect class="bar" x="0" y="20" width="440" height="8" rx="4" fill="url(#web)"/>
+    </g>
+  </g>
+</svg>

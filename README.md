@@ -125,15 +125,10 @@
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Tran-008&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080c14&title_color=2dd4bf&icon_color=38bdf8&text_color=cbd5e1" alt="Tran-008 GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tran-008&layout=compact&theme=tokyonight&hide_border=true&bg_color=080c14&title_color=2dd4bf&text_color=cbd5e1" alt="Tran-008 Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Tran-008&theme=tokyonight&hide_border=true&background=080c14&ring=2dd4bf&fire=38bdf8&currStreakLabel=2dd4bf" alt="GitHub Streak" />
+<img src="./assets/analytics.svg" alt="Tran-008 Portfolio Telemetry & Core Stack" width="100%" />
 
 <br/><br/>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Tran-008&theme=tokyo-night&bg_color=080c14&color=38bdf8&line=2dd4bf&point=a78bfa&area=true&hide_border=true)](https://github.com/Tran-008)
+<img src="https://streak-stats.demolab.com?user=Tran-008&theme=tokyonight&hide_border=true&background=080c14&ring=2dd4bf&fire=38bdf8&currStreakLabel=2dd4bf" alt="GitHub Streak" />
 
 </div>
